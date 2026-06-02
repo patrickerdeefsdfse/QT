@@ -1,0 +1,4 @@
+date,symbol,side,quantity,price,note,is_paper
+2024-01-05,AAA,buy,100,10.5,模拟买入，非真实交易,True
+2024-02-08,ETF_DEMO_300,buy,300,3.2,模拟配置宽基 ETF,True
+2024-03-15,AAA,sell,30,11.2,模拟降低单一持仓,True

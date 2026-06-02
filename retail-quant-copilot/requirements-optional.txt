@@ -1,0 +1,4 @@
+-r requirements-data.txt
+pillow
+pytesseract
+faster-whisper

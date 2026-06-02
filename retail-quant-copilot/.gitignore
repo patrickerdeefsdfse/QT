@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+*.log
+safety_audit.log
+.streamlit/secrets.toml
+data/external/
